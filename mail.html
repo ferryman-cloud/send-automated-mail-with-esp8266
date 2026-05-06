@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mail It</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f3f6;
+      padding: 20px;
+    }
+    h2 {
+      color: #333;
+      text-align: center;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(12, 12, 12, 0.1);
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="number"],
+    input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    input[type="submit"] {
+      width: 100%;
+      background-color: #007bff;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+    label {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Mail It</h2>
+  <form method="POST" action="/save">
+    <label for="ssid">WiFi SSID:</label>
+    <input type="text" id="ssid" name="ssid" required>
+
+    <label for="wifi_pass">WiFi Password:</label>
+    <input type="password" id="wifi_pass" name="wifi_pass" required>
+
+    <label for="smtp_email">Sender Email (SMTP):</label>
+    <input type="email" id="smtp_email" name="smtp_email" required>
+
+    <label for="smtp_pass">Sender Password:</label>
+    <input type="password" id="smtp_pass" name="smtp_pass" required>
+
+    <label for="smtp_server">SMTP Server:</label>
+    <input type="text" id="smtp_server" name="smtp_server" placeholder="smtp.gmail.com" required>
+
+    <label for="smtp_port">SMTP Port:</label>
+    <input type="number" id="smtp_port" name="smtp_port" placeholder="587" required>
+
+    <label for="to_email">Recipient Email:</label>
+    <input type="email" id="to_email" name="to_email" required>
+
+    <input type="submit" value="Save">
+  </form>
+
+</body>
+</html>
